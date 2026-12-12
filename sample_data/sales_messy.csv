@@ -1,0 +1,7 @@
+Order ID,Date,Region,Product,Units,Unit Price,Revenue,Status
+M-2001,2026-09-01,North,Notebook,10,₹8.50,₹85.00,Complete
+M-2002,2026-09-31,South,Pen Set,5,₹14.00,₹70.00,Complete
+M-2003,03/04/2026,East,Desk Lamp,2,$32.00,$64.00,Pending
+M-2003,03/04/2026,East,Desk Lamp,2,$32.00,$64.00,Pending
+M-2004,2026-09-04,West,Stapler,,₹11.25,,Complete
+M-2005,2026-09-05,North,Notebook,4,₹8.50,₹34.00,Complete
